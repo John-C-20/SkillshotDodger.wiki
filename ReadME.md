@@ -4,7 +4,7 @@ This is a game/practice tool intended to help users train their reaction speed t
 Functionality and MVPs:
 Users will be able to move their character using right click on their mouse. There will be an option to increase the number of enemies to play against. Enemies shoot projectiles towards the user at various speeds. There will be a timer to that tracks how long the user is able to survive. 
 
-Wireframes:![](file:///Users/johncheung/Downloads/Untitled%20(Draft)-1.jpg)
+Wireframes:
 
 
 Architecture and Technology:
